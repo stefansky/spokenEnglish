@@ -1,0 +1,30 @@
+p, super_admin, order, read
+p, super_admin, order, create
+p, super_admin, order, update
+p, super_admin, order, delete
+p, super_admin, user, read
+p, super_admin, user, create
+p, super_admin, user, update
+p, super_admin, user, delete
+
+p, dept_manager, order, read
+p, dept_manager, order, create
+p, dept_manager, order, update
+p, dept_manager, user, read
+p, dept_manager, user, create
+p, dept_manager, user, update
+
+p, employee, order, read
+p, employee, user, read
+
+p, sales, order, read
+p, sales, order, create
+p, sales, order, update
+
+g, admin, super_admin
+g, tech_manager, dept_manager
+g, sales_manager, dept_manager
+g, developer, employee
+g, tester, employee
+g, sales1, sales
+g, sales2, sales
